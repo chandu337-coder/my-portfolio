@@ -1,0 +1,69 @@
+/* ==========================================================================
+   Nocturne Editorial — Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Surface & Canvas */
+  --bg-void: #08090A;
+  --bg-surface: #101214;
+  --bg-surface-hover: #171A1D;
+  --bg-glass: rgba(8, 9, 10, 0.78);
+
+  /* Hairlines & Borders */
+  --border-hairline: rgba(244, 244, 240, 0.09);
+  --border-strong: rgba(244, 244, 240, 0.22);
+
+  /* Typography Ink */
+  --text-primary: #F4F4F0;
+  --text-secondary: #9CA39E;
+  --text-muted: #5E6460;
+
+  /* Electric Lime Accent */
+  --accent-lime: #C8FF2E;
+  --accent-lime-hover: #D6FF5C;
+  --accent-lime-soft: rgba(200, 255, 46, 0.10);
+  --accent-lime-border: rgba(200, 255, 46, 0.35);
+  --accent-ink: #08090A;
+
+  /* Font Families */
+  --font-display: 'Syne', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.85rem, 8.6vw, 8.15rem);
+  --text-h2: clamp(2rem, 4.5vw, 3.75rem);
+  --text-h3: clamp(1.35rem, 2.2vw, 1.85rem);
+  --text-body-lg: clamp(1.05rem, 1.35vw, 1.25rem);
+  --text-body: clamp(0.95rem, 1.05vw, 1.05rem);
+  --text-mono-sm: 0.75rem;
+  --text-mono-xs: 0.6875rem;
+
+  /* Spacing & Layout */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --nav-height: 76px;
+  --section-py: clamp(4.5rem, 9vw, 8.5rem);
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-pill: 9999px;
+
+  /* Easing & Timing */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 1, 0.5, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-sticky: 30;
+  --z-overlay: 40;
+  --z-nav: 50;
+  --z-modal: 60;
+  --z-grain: 90;
+}
