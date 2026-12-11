@@ -41,7 +41,7 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background-color: var(--accent-lime);
+  background-color: var(--accent-gold);
 }
 
 @keyframes marquee-scroll {

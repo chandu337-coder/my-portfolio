@@ -13,7 +13,7 @@
 }
 
 .section-header__index {
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .section-header__rule {
@@ -41,7 +41,7 @@
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 400;
-  color: var(--accent-lime);
+  color: var(--accent-gold);
   padding-inline: 0.08em;
 }
 

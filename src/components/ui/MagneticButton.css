@@ -20,14 +20,14 @@
 }
 
 .magnetic-btn--primary {
-  background-color: var(--accent-lime);
+  background-color: var(--accent-gold);
   color: var(--accent-ink);
-  border: 1px solid var(--accent-lime);
+  border: 1px solid var(--accent-gold);
 }
 
 .magnetic-btn--primary:hover {
-  background-color: var(--accent-lime-hover);
-  border-color: var(--accent-lime-hover);
+  background-color: var(--accent-gold-hover);
+  border-color: var(--accent-gold-hover);
   box-shadow: 0 0 28px rgba(200, 255, 46, 0.25);
 }
 
@@ -38,9 +38,9 @@
 }
 
 .magnetic-btn--ghost:hover {
-  border-color: var(--accent-lime);
-  color: var(--accent-lime);
-  background-color: var(--accent-lime-soft);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+  background-color: var(--accent-gold-soft);
 }
 
 .magnetic-btn__arrow {

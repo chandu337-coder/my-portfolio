@@ -63,7 +63,7 @@
   font-size: var(--text-mono-xs);
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .about__subrole {
@@ -119,7 +119,7 @@
 .about__pillar-code {
   font-family: var(--font-mono);
   font-size: var(--text-mono-xs);
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .about__pillar-title {

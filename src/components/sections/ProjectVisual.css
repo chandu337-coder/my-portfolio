@@ -44,7 +44,7 @@
 }
 
 .project-visual__code-accent {
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .project-visual__code-bright {
@@ -70,5 +70,5 @@
 }
 
 .project-visual__row-tag {
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }

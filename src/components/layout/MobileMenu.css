@@ -33,14 +33,14 @@
 
 .mobile-menu__link:hover,
 .mobile-menu__link:focus-visible {
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .mobile-menu__index {
   font-family: var(--font-mono);
   font-size: var(--text-mono-sm);
   font-weight: 400;
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .mobile-menu__footer {
@@ -54,7 +54,7 @@
 .mobile-menu__email {
   font-family: var(--font-mono);
   font-size: var(--text-mono-sm);
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .mobile-menu__meta {

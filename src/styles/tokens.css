@@ -18,11 +18,13 @@
   --text-secondary: #9CA39E;
   --text-muted: #5E6460;
 
-  /* Electric Lime Accent */
-  --accent-lime: #C8FF2E;
-  --accent-lime-hover: #D6FF5C;
-  --accent-lime-soft: rgba(200, 255, 46, 0.10);
-  --accent-lime-border: rgba(200, 255, 46, 0.35);
+  /* Golden / Amber Accents */
+  --accent-gold: #D4A800;
+  --accent-gold-hover: #E8C547;
+  --accent-gold-soft: rgba(212, 168, 0, 0.10);
+  --accent-gold-border: rgba(212, 168, 0, 0.35);
+  --accent-orange: #CC5500;
+  --accent-orange-hover: #E86A17;
   --accent-ink: #08090A;
 
   /* Font Families */

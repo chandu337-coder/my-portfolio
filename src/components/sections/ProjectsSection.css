@@ -36,7 +36,7 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background-color: var(--accent-lime);
+  background-color: var(--accent-gold);
   z-index: 0;
 }
 

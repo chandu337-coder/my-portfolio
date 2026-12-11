@@ -52,6 +52,6 @@
 }
 
 .footer__top-btn:hover {
-  border-color: var(--accent-lime);
-  color: var(--accent-lime);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
 }

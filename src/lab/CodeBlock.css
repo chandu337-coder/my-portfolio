@@ -1,0 +1,149 @@
+.code-block-wrapper {
+  position: relative;
+  background: #0a0b0d;
+  border: 1px solid rgba(212, 168, 0, 0.3);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.code-block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.85rem;
+  background: rgba(16, 18, 20, 0.9);
+  border-bottom: 1px solid rgba(212, 168, 0, 0.15);
+}
+
+.code-lang-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--accent-gold);
+  background: var(--accent-gold-soft);
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+}
+
+.copy-btn {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(212, 168, 0, 0.25);
+  color: var(--text-primary);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.copy-btn:hover:not(.copied) {
+  background: var(--accent-gold-soft);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold-hover);
+}
+
+.copy-btn.copied {
+  background: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: var(--bg-void);
+  box-shadow: 0 0 10px rgba(212, 168, 0, 0.4);
+}
+
+.code-pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+}
+
+.code-line-numbers {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  padding: 1rem 0.75rem;
+  background: rgba(8, 9, 10, 0.9);
+  border-right: 1px solid rgba(212, 168, 0, 0.15);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: rgba(244, 244, 240, 0.35);
+  user-select: none;
+}
+
+.code-line-numbers span {
+  display: block;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.code-code {
+  display: block;
+  padding: 1rem 1rem 1rem calc(0.75rem + 48px);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  tab-size: 2;
+}
+
+/* C++ Syntax Highlighting */
+.cpp-keyword {
+  color: var(--accent-orange-hover);
+  font-weight: 600;
+}
+
+.cpp-type {
+  color: #e8c547;
+  font-weight: 600;
+}
+
+.cpp-literal {
+  color: #ff9f43;
+}
+
+.cpp-string {
+  color: #6ab04c;
+}
+
+.cpp-char {
+  color: #6ab04c;
+}
+
+.cpp-number {
+  color: #7dcfff;
+}
+
+.cpp-comment {
+  color: rgba(244, 244, 240, 0.4);
+  font-style: italic;
+}
+
+.cpp-operator {
+  color: rgba(244, 244, 240, 0.85);
+}
+
+.cpp-ident {
+  color: var(--text-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .code-line-numbers {
+    position: static;
+    flex-direction: row;
+    padding: 0.5rem;
+    border-right: none;
+    border-bottom: 1px solid rgba(212, 168, 0, 0.15);
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .code-code {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

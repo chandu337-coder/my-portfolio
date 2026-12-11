@@ -36,7 +36,7 @@
 }
 
 .project-modal__index {
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .project-modal__close {
@@ -55,8 +55,8 @@
 }
 
 .project-modal__close:hover {
-  border-color: var(--accent-lime);
-  color: var(--accent-lime);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
 }
 
 .project-modal__header {
@@ -93,7 +93,7 @@
 .project-modal__label {
   display: block;
   margin-bottom: 0.65rem;
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .project-modal__overview {
@@ -117,7 +117,7 @@
   content: '→';
   position: absolute;
   left: 0;
-  color: var(--accent-lime);
+  color: var(--accent-gold);
   font-family: var(--font-mono);
 }
 

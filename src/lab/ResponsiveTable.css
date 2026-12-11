@@ -1,0 +1,192 @@
+.resp-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 168, 0, 0.2);
+  background: rgba(8, 9, 10, 0.8);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.resp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.825rem;
+  min-width: 600px;
+}
+
+.resp-table thead {
+  background: rgba(16, 18, 20, 0.95);
+  border-bottom: 2px solid var(--accent-gold-border);
+}
+
+.resp-table th {
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  white-space: nowrap;
+}
+
+.resp-th-content {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.resp-th-tooltip {
+  font-size: 0.7rem;
+  color: rgba(212, 168, 0, 0.6);
+  cursor: help;
+}
+
+.resp-table tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  transition: background 0.2s ease;
+}
+
+.resp-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.resp-striped tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.resp-hover tbody tr:hover {
+  background: rgba(212, 168, 0, 0.06);
+}
+
+.resp-table td {
+  padding: 0.55rem 0.75rem;
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.resp-table td code {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 0.15rem 0.35rem;
+  border-radius: 3px;
+}
+
+.resp-code {
+  color: var(--text-primary);
+}
+
+.resp-code-success {
+  color: #4ecdc4;
+}
+
+.resp-code-fail {
+  color: #ff6b6b;
+}
+
+/* Test Case Badges */
+.test-case-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.test-case-normal {
+  background: rgba(78, 205, 196, 0.15);
+  border: 1px solid rgba(78, 205, 196, 0.4);
+  color: #4ecdc4;
+}
+
+.test-case-boundary {
+  background: rgba(255, 230, 109, 0.15);
+  border: 1px solid rgba(255, 230, 109, 0.4);
+  color: #ffe66d;
+}
+
+.test-case-special {
+  background: rgba(255, 107, 107, 0.15);
+  border: 1px solid rgba(255, 107, 107, 0.4);
+  color: #ff6b6b;
+}
+
+/* Status Badges */
+.test-status-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.test-status-pass {
+  background: rgba(78, 205, 196, 0.15);
+  border: 1px solid rgba(78, 205, 196, 0.4);
+  color: #4ecdc4;
+}
+
+.test-status-fail {
+  background: rgba(255, 107, 107, 0.15);
+  border: 1px solid rgba(255, 107, 107, 0.4);
+  color: #ff6b6b;
+}
+
+/* Empty State */
+.resp-table-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  color: rgba(244, 244, 240, 0.4);
+  font-style: italic;
+}
+
+/* Compact Mode */
+.resp-compact .resp-table th,
+.resp-compact .resp-table td {
+  padding: 0.35rem 0.5rem;
+}
+
+/* Responsive Card View for very narrow screens */
+@media (max-width: 520px) {
+  .resp-table thead {
+    display: none;
+  }
+
+  .resp-table tbody tr {
+    display: block;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    margin: 0;
+  }
+
+  .resp-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.35rem 0;
+    border: none;
+  }
+
+  .resp-table td::before {
+    content: attr(data-label);
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+  }
+
+  .resp-table td code {
+    font-size: 0.7rem;
+  }
+}

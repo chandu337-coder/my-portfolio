@@ -91,13 +91,13 @@
 }
 
 .contact__channel-action:hover {
-  border-color: var(--accent-lime);
-  color: var(--accent-lime);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
 }
 
 .contact__channel-action--copied {
-  background-color: var(--accent-lime);
-  border-color: var(--accent-lime);
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
   color: var(--accent-ink);
 }
 
@@ -144,7 +144,7 @@
 .contact__input:focus,
 .contact__textarea:focus {
   outline: none;
-  border-color: var(--accent-lime);
+  border-color: var(--accent-gold);
 }
 
 .contact__textarea {
@@ -164,7 +164,7 @@
 .contact__status {
   font-family: var(--font-mono);
   font-size: var(--text-mono-xs);
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .contact__status--error {

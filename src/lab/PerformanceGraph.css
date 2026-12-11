@@ -1,0 +1,182 @@
+.perf-graph-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 560px;
+}
+
+.perf-graph-title {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  letter-spacing: 0.05em;
+}
+
+.perf-graph-svg-container {
+  position: relative;
+  width: 100%;
+}
+
+.perf-graph-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Placeholder State */
+.perf-graph-placeholder {
+  width: 100%;
+  aspect-ratio: 13 / 7;
+  background: rgba(8, 9, 10, 0.6);
+  border: 2px dashed rgba(212, 168, 0, 0.25);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.perf-placeholder-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem;
+  color: rgba(244, 244, 240, 0.5);
+}
+
+.perf-placeholder-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+  opacity: 0.6;
+}
+
+.perf-placeholder-text {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+  margin: 0 0 0.5rem;
+}
+
+.perf-placeholder-hint {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 400px;
+}
+
+/* Grid & Axes */
+.perf-grid-line {
+  stroke: rgba(255, 255, 255, 0.04);
+  stroke-width: 1;
+}
+
+.perf-axis {
+  stroke: rgba(212, 168, 0, 0.4);
+  stroke-width: 1.5;
+}
+
+.perf-tick {
+  stroke: rgba(212, 168, 0, 0.4);
+  stroke-width: 1;
+}
+
+.perf-tick-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  fill: rgba(244, 244, 240, 0.6);
+}
+
+.perf-axis-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  fill: var(--accent-gold-hover);
+}
+
+/* Curve */
+.perf-curve {
+  stroke: var(--accent-gold);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 6px rgba(212, 168, 0, 0.5));
+  transition: stroke-dashoffset 0.8s ease;
+}
+
+/* Points */
+.perf-point {
+  fill: var(--accent-gold);
+  stroke: var(--bg-void);
+  stroke-width: 2;
+  r: 4;
+  filter: drop-shadow(0 0 4px rgba(212, 168, 0, 0.6));
+  transition: r 0.2s ease, filter 0.2s ease;
+}
+
+.perf-point:hover {
+  r: 6;
+  filter: drop-shadow(0 0 8px rgba(212, 168, 0, 0.8));
+}
+
+/* Hit areas for tooltip */
+.perf-hit-area {
+  cursor: crosshair;
+}
+
+/* Tooltip */
+.perf-tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  transform: translateX(-50%);
+  padding: 0.5rem 0.75rem;
+  background: rgba(8, 9, 10, 0.95);
+  border: 1px solid var(--accent-gold-border);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-primary);
+  pointer-events: none;
+  z-index: 10;
+  white-space: nowrap;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.perf-tooltip-label {
+  color: rgba(244, 244, 240, 0.7);
+  margin-right: 1rem;
+}
+
+.perf-tooltip-x,
+.perf-tooltip-y {
+  color: var(--accent-gold);
+  font-weight: 700;
+}
+
+/* Legend */
+.perf-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.perf-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-primary);
+}
+
+.perf-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}

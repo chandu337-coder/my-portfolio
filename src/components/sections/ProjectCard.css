@@ -40,7 +40,7 @@
   }
 
   .project-card:hover {
-    border-color: var(--accent-lime-border);
+    border-color: var(--accent-gold-border);
     background-color: var(--bg-surface-hover);
     transform: translateY(-3px);
   }
@@ -76,7 +76,7 @@
   font-family: var(--font-mono);
   font-size: var(--text-mono-xs);
   letter-spacing: 0.08em;
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .project-card__category {
@@ -105,7 +105,7 @@
 }
 
 .project-card:hover .project-card__title {
-  color: var(--accent-lime);
+  color: var(--accent-gold);
 }
 
 .project-card__arrow {
@@ -129,8 +129,8 @@
 
 .project-card:hover .project-card__arrow {
   transform: translate(2px, -2px);
-  background-color: var(--accent-lime);
-  border-color: var(--accent-lime);
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
   color: var(--accent-ink);
 }
 

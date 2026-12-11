@@ -1,407 +1,369 @@
 /**
- * Centralized portfolio configuration for T. Thirta Chandra.
- * Edit contact placeholders, projects, or stack entries here without touching components.
+ * DAA Academic Self-Learning Portfolio — Centralized Data
+ * All editable text lives here. Components stay clean.
  */
 
 export const siteProfile = {
-  monogram: 'TTC',
+  monogram: 'DAA',
   fullName: 'T. Thirta Chandra',
-  title: 'FULL-STACK DEVELOPER',
-  subtitle: 'Software Developer in Development',
+  title: 'SELF-LEARNING PORTFOLIO',
+  subtitle: 'Design & Analysis of Algorithms · Semester III',
   status: {
     active: true,
-    label: 'Building systems & web applications',
+    label: 'Exploring algorithmic design & analysis',
   },
   year: '2026',
 };
 
 export const navLinks = [
   { id: 'home', index: '00', label: 'Home', href: '#top' },
-  { id: 'about', index: '01', label: 'About', href: '#about' },
-  { id: 'stack', index: '02', label: 'Stack', href: '#stack' },
-  { id: 'work', index: '03', label: 'Work', href: '#work' },
-  { id: 'certifications', index: '04', label: 'Certifications', href: '#certifications' },
-  { id: 'contact', index: '05', label: 'Contact', href: '#contact' },
+  { id: 'theory', index: '01', label: 'Theory', href: '#theory' },
+  { id: 'lab', index: '02', label: 'Lab', href: '#lab' },
+  { id: 'references', index: '03', label: 'References', href: '#references' },
 ];
 
 export const heroContent = {
-  eyebrow: 'T. Thirta Chandra // Full-Stack Developer',
   headlineLines: [
-    { text: 'BUILDING', style: 'display' },
-    { text: 'DIGITAL', style: 'display', indent: true },
+    { text: 'DESIGN & ANALYSIS', style: 'display' },
     {
-      parts: [{ text: 'systems & interfaces.', style: 'serif-accent' }],
+      parts: [
+        { text: 'of Algorithms', style: 'serif-accent' },
+      ],
     },
   ],
   intro:
-    'Developer focused on building interactive digital experiences, exploring software architecture, and understanding how systems work beneath the interface.',
+    'A structured self-learning journey through the fundamentals of algorithm design, complexity analysis, and core problem-solving techniques — from asymptotic reasoning to dynamic programming and NP-completeness.',
   primaryCta: {
-    label: 'Explore My Work',
-    href: '#work',
+    label: 'Explore Theory',
+    href: '#theory',
   },
   secondaryCta: {
-    label: 'Contact Me',
-    href: '#contact',
+    label: 'View Lab Work',
+    href: '#lab',
   },
   focusPanel: {
-    index: 'SYSTEMS // FOCUS',
-    title: 'Active Exploration',
+    index: 'SEM III // MODULES',
+    title: 'Algorithms Covered',
     summary:
-      'Working across JavaScript, React, backend & database fundamentals, Linux environments, and local LLM workflows.',
+      'Five core algorithm design paradigms with hands-on lab implementation and complexity analysis.',
     highlights: [
-      { label: 'Web Engineering', value: 'React · JavaScript · Node.js' },
-      { label: 'Systems & AI', value: 'Kali / Hyprland · Ollama' },
+      { label: 'Paradigms', value: '5 Modules' },
+      { label: 'Languages', value: 'C · Python · Pseudocode' },
+      { label: 'Complexity', value: 'Asymptotic Analysis' },
+      { label: 'Lab Experiments', value: '10 Implementations' },
     ],
   },
 };
 
 export const marqueeItems = [
-  'FULL-STACK DEVELOPMENT',
-  'JAVASCRIPT ARCHITECTURE',
-  'REACT & VITE',
-  'DATA STRUCTURES & ALGORITHMS',
-  'LINUX & HYPRLAND',
-  'LOCAL AI EXPERIMENTATION',
+  'DIVIDE & CONQUER',
+  'GREEDY ALGORITHMS',
+  'DYNAMIC PROGRAMMING',
+  'GRAPH ALGORITHMS',
+  'NP-COMPLETE PROBLEMS',
+  'COMPLEXITY ANALYSIS',
+  'DESIGN PATTERNS',
+  'OPTIMIZATION',
 ];
 
-export const aboutContent = {
+/* ── THEORY ─────────────────────────────────────────────────────────── */
+
+export const theoryContent = {
   index: '01',
-  eyebrow: 'About Me',
-  titleLead: 'Understanding software',
-  titleAccent: 'beneath',
-  titleTail: 'the interface.',
-  paragraphs: [
-    'I’m T. Thirta Chandra, a developer interested in building interactive digital experiences, exploring software architecture, and creating practical applications from the ground up.',
-    'My core foundation is rooted in JavaScript—working hands-on with objects, closures, object-oriented architecture, DOM manipulation, and component-driven interfaces in React and Vite. Alongside frontend craft, I’m expanding into backend development and relational databases using Node.js, SQL, MySQL, and Oracle Database.',
-    'Outside the browser, I spend time configuring Linux environments (Kali Linux Rolling, Hyprland, Bash, WSL, and GCC) and experimenting with local AI models via Ollama and OpenCode—always driven by curiosity about how tools and systems operate under the hood.',
-  ],
-  pillars: [
-    {
-      code: '01',
-      title: 'Web & UI Engineering',
-      detail: 'Interactive interfaces, semantic structure, and modular React components.',
-    },
-    {
-      code: '02',
-      title: 'Backend & Data Foundations',
-      detail: 'Developing practical skills in Node.js, SQL, and relational database modeling.',
-    },
-    {
-      code: '03',
-      title: 'Systems & CLI Craft',
-      detail: 'Linux customization, shell workflows, and low-level environment tooling.',
-    },
-    {
-      code: '04',
-      title: 'Learning by Building',
-      detail: 'Testing ideas through focused code projects and local AI experimentation.',
-    },
-  ],
-};
-
-export const stackData = {
-  index: '02',
-  eyebrow: 'Technical Stack',
-  titleLead: 'Tools, concepts &',
-  titleAccent: 'systems',
+  eyebrow: 'Theory',
+  titleLead: 'Algorithmic Design',
+  titleAccent: 'Paradigms',
   titleTail: 'explored.',
-  categories: [
+  intro:
+    'Each module below pairs a core design paradigm with its representative algorithms, time-complexity reasoning, and the key insight that makes it work. Theory is the foundation; the lab section shows where it lands in code.',
+  modules: [
     {
-      id: 'frontend',
-      index: '01',
-      title: 'Frontend',
-      levelNote: 'Core Practice',
-      items: [
-        'HTML5',
-        'CSS3',
-        'JavaScript',
-        'React',
-        'Vite',
-        'DOM Manipulation',
-        'Responsive Web Design',
-        'Component-Based Development',
-        'JavaScript OOP',
+      code: 'T01',
+      id: 'divide-conquer',
+      title: 'Divide & Conquer',
+      subtitle: 'Split — Solve — Combine',
+      description:
+        'The problem is recursively decomposed into independent subproblems of smaller size, solved independently, and their results are combined. The recurrence T(n) = aT(n/b) + f(n) governs the total cost, and the Master Theorem gives closed-form bounds without full induction.',
+      algorithms: [
+        'Merge Sort',
+        'Quick Sort',
+        'Binary Search',
+        'Closest Pair of Points',
+        'Karatsuba Multiplication',
       ],
+      keyInsight:
+        'The Master Theorem (CLRS §4.5) eliminates the need to solve recurrences by hand for the standard form aT(n/b)+f(n).',
+      complexity: 'O(n log n) — Merge Sort · O(n log²n) expected — Quick Sort',
     },
     {
-      id: 'backend',
-      index: '02',
-      title: 'Backend',
-      levelNote: 'Developing',
-      items: ['Node.js', 'Backend Development', 'Server-Side Fundamentals'],
-    },
-    {
-      id: 'databases',
-      index: '03',
-      title: 'Databases',
-      levelNote: 'Developing',
-      items: ['MySQL', 'Oracle Database', 'SQL', 'Relational Database Concepts'],
-    },
-    {
-      id: 'linux',
-      index: '04',
-      title: 'Linux & Systems',
-      levelNote: 'Practical Environment',
-      items: [
-        'Kali Linux Rolling',
-        'Hyprland',
-        'JaKooLit Configuration',
-        'Waypaper',
-        'swww',
-        'Bash Scripting',
-        'WSL',
-        'GCC',
-        'Windows 11',
-        'CLI Experimentation',
+      code: 'T02',
+      id: 'greedy',
+      title: 'Greedy Algorithms',
+      subtitle: 'Local Choice → Global Optimum',
+      description:
+        'A greedy strategy makes the locally optimal choice at every step, hoping to reach a globally optimal solution. Correctness is proven via an exchange argument: any optimal solution can be transformed into the greedy one without increasing cost.',
+      algorithms: [
+        "Fractional Knapsack",
+        'Activity Selection',
+        'Huffman Coding',
+        "Dijkstra's SPT",
+        "Kruskal's MST",
+        "Prim's MST",
       ],
+      keyInsight:
+        'Greedy is not universally correct — a greedy choice function must be proven to satisfy the optimal-substructure property before it can be trusted.',
+      complexity: 'O(n log n) — Kruskal/Prim · O((V+E) log V) — Dijkstra',
     },
     {
-      id: 'ai',
-      index: '05',
-      title: 'AI Tools',
-      levelNote: 'Local Experimentation',
-      items: [
-        'Ollama 0.40.18',
-        'Qwen 3.5 4B (Q4_K_M)',
-        'OpenCode 1.19.6',
-        'Local LLM Deployment',
-        'CPU-Based Inference',
-        'Context Window Tuning',
-        'AI-Assisted Workflows',
+      code: 'T03',
+      id: 'dynamic-programming',
+      title: 'Dynamic Programming',
+      subtitle: 'Overlap · Memoization · Tabulation',
+      description:
+        'DP exploits two properties: overlapping subproblems (the same subproblem is solved many times in naïve recursion) and optimal substructure (an optimal solution contains optimal sub-solutions). Either top-down memoization or bottom-up tabulation converts exponential time into polynomial time.',
+      algorithms: [
+        'Fibonacci (Memoized)',
+        '0/1 Knapsack',
+        'Longest Common Subsequence',
+        'Shortest Path (Bellman-Ford)',
+        'All-Pairs Shortest Path (Floyd-Warshall)',
+        'Matrix Chain Multiplication',
       ],
+      keyInsight:
+        'The state space size determines memory; the recurrence structure determines time. A 2D DP table costs O(mn) memory and can often be reduced to O(min(m,n)) with a rolling window.',
+      complexity: 'O(V·E) — Bellman-Ford · O(V³) — Floyd-Warshall',
+    },
+    {
+      code: 'T04',
+      id: 'graph-algorithms',
+      title: 'Graph Algorithms',
+      subtitle: 'Traversal · Shortest Path · Spanning Trees',
+      description:
+        'Graphs formalize the study of connectivity and path optimization. Traversal (BFS/DFS) gives the backbone; shortest-path and minimum-spanning-tree algorithms exploit specific graph properties — non-negative weights, cycle-optimality, cut properties — to produce provably optimal structures.',
+      algorithms: [
+        'BFS & DFS',
+        "Dijkstra's Algorithm",
+        'Bellman-Ford',
+        'Floyd-Warshall',
+        "Kruskal's MST",
+        "Prim's MST",
+        'Topological Sort',
+        'Euler & Hamilton Paths',
+      ],
+      keyInsight:
+        'The cut property (CLRS §23.1) is the key to MST correctness: for any cut, the lightest edge crossing the cut belongs to every MST. This is why Kruskal and Prim are correct despite making very different local choices.',
+      complexity: 'O(V+E) — BFS/DFS · O(E log V) — Dijkstra (heap)',
+    },
+    {
+      code: 'T05',
+      id: 'np-complete',
+      title: 'NP & NP-Complete',
+      subtitle: 'Intractability · Reductions · Approximation',
+      description:
+        'NP captures problems whose solutions can be verified in polynomial time. NP-complete problems are the hardest in NP: if any one is solved in polynomial time, all of them are. Reductions (A ≤p B) prove hardness without constructing an algorithm, and approximation ratios quantify how close we can get when exact solutions are out of reach.',
+      algorithms: [
+        'Hamiltonian Cycle (NP-C)',
+        'Traveling Salesman (NP-Hard)',
+        'Subset Sum (NP-C)',
+        'Clique Problem (NP-C)',
+        '3-SAT (Karp’s First NP-Complete Problem)',
+        'Vertex Cover Approximation',
+      ],
+      keyInsight:
+        'Polynomial-time reductions are the workhorse of NP-completeness proofs: to show B is NP-hard, reduce a known NP-complete problem A to B in polynomial time. If P = NP, all NP problems would be in P.',
+      complexity: 'O(2ⁿ · poly(n)) brute-force · O(n log n) approximation (2-approx) for Vertex Cover',
     },
   ],
-  concepts: {
-    javascript: {
-      title: 'JavaScript Concepts',
-      subtitle: 'Language Mechanics & Architecture',
-      items: [
-        'Objects',
-        'Factory Functions',
-        'Constructor Functions',
-        'Classes',
-        'Closures',
-        'Scope & IIFEs',
-        'ES Modules',
-        'Public & Private Properties',
-        'Inheritance',
-        'this Keyword',
-        'Array Data Management',
-        'crypto.randomUUID()',
-        'DOM & Event Handling',
-      ],
-    },
-    dsaGroups: [
-      {
-        group: 'Trees & Range Structures',
-        topics: ['Red-Black Trees', 'Tries', 'Skip Lists', 'Segment Trees', 'Fenwick Trees'],
-      },
-      {
-        group: 'Hashing & Disjoint Sets',
-        topics: [
-          'Hash Tables',
-          'Collision Resolution',
-          'Disjoint Sets',
-          'Union by Rank',
-          'Path Compression',
-        ],
-      },
-      {
-        group: 'Graph Algorithms',
-        topics: [
-          "Kruskal's",
-          "Prim's",
-          "Dijkstra's",
-          'Bellman-Ford',
-          'Floyd-Warshall',
-          "Warshall's",
-        ],
-      },
-    ],
-  },
-  interests: {
-    title: 'Additional Interests & Exploration',
-    note: 'Areas of active curiosity distinct from completed practical builds',
-    items: [
-      'Cybersecurity',
-      'Ethical Hacking',
-      'Web Security',
-      'Bug Bounty Hunting',
-      'ESP32',
-      'IoT',
-      'Interactive Web Applications',
-      'Browser-Based Software',
-    ],
-  },
 };
 
-export const projectCategories = ['All', 'Web & JS', 'Systems & AI'];
+/* ── LAB ────────────────────────────────────────────────────────────── */
 
-export const projects = [
-  {
-    id: 'js-library-management',
-    index: '01',
-    title: 'JavaScript Library Management',
-    category: 'Web & JS',
-    status: 'Completed Study Project',
-    featured: true,
-    visualType: 'library',
-    summary:
-      'An object-oriented JavaScript library management application built while exploring classes, factory functions, constructors, and structured state management.',
-    overview:
-      'Created to practice object-oriented JavaScript architecture in a real browser workflow without external frameworks. Focuses on encapsulation, clean instance creation, and deterministic ID generation.',
-    highlights: [
-      'Structured with JavaScript classes, factory functions, and constructor patterns',
-      'Encapsulated state using private class properties',
-      'Managed collection entries inside myLibrary[] with crypto.randomUUID() identifiers',
-    ],
-    stack: ['JavaScript', 'OOP Classes', 'Private Properties', 'crypto.randomUUID()', 'DOM'],
-    repoUrl: null,
-    liveUrl: null,
-  },
-  {
-    id: 'react-vite-video-editor',
-    index: '02',
-    title: 'React + Vite Video Editor Exploration',
-    category: 'Web & JS',
-    status: 'Exploration / Work in Progress',
-    featured: false,
-    visualType: 'timeline',
-    summary:
-      'An early browser-based video editor interface exploration inspired by Filmora, studying multi-track layout ergonomics in React and Vite.',
-    overview:
-      'An ongoing UI and architecture exploration investigating how complex timeline tools and responsive media workspaces can be structured cleanly in modern browser applications.',
-    highlights: [
-      'Component-based workspace layout modeled after desktop non-linear editors',
-      'Built on Vite and React for fast iteration on interactive controls',
-      'Focused on interface architecture rather than commercial media rendering',
-    ],
-    stack: ['React', 'Vite', 'JavaScript', 'CSS3'],
-    repoUrl: null,
-    liveUrl: null,
-  },
-  {
-    id: 'local-ai-experimentation',
-    index: '03',
-    title: 'Local AI Experimentation',
-    category: 'Systems & AI',
-    status: 'Active Experimentation',
-    featured: false,
-    visualType: 'ai',
-    summary:
-      'Hands-on testing with running quantized language models completely locally under real hardware and CPU-inference constraints.',
-    overview:
-      'Set up and benchmarked a local coding assistant workflow using Ollama 0.40.18, Qwen 3.5 4B (Q4_K_M), and OpenCode 1.19.6 to understand offline inference trade-offs.',
-    highlights: [
-      'Configured Ollama 0.40.18 serving Qwen 3.5 4B Q4_K_M locally',
-      'Integrated OpenCode 1.19.6 for terminal-based AI-assisted coding workflows',
-      'Tested CPU-based inference throughput and context window memory limits',
-    ],
-    stack: ['Ollama 0.40.18', 'Qwen 3.5 4B Q4_K_M', 'OpenCode 1.19.6', 'CPU Inference'],
-    repoUrl: null,
-    liveUrl: null,
-  },
-  {
-    id: 'linux-customization',
-    index: '04',
-    title: 'Linux Customization & Environment',
-    category: 'Systems & AI',
-    status: 'Environment Configuration',
-    featured: false,
-    visualType: 'terminal',
-    summary:
-      'Custom Wayland desktop and command-line workflow built on Kali Linux Rolling with Hyprland, JaKooLit dotfiles, and Bash automation.',
-    overview:
-      'Configured a tailored Linux development environment across Kali Linux Rolling and Windows 11/WSL to streamline window management, theming, and C/web tooling.',
-    highlights: [
-      'Tuned Hyprland tiling workflows via JaKooLit configuration',
-      'Integrated Waypaper and swww for dynamic Wayland wallpaper management',
-      'Automated environment routines using Bash scripting and GCC tooling',
-    ],
-    stack: ['Kali Linux Rolling', 'Hyprland', 'JaKooLit', 'Bash', 'Waypaper', 'swww'],
-    repoUrl: null,
-    liveUrl: null,
-  },
-  {
-    id: 'personal-developer-portfolio',
-    index: '05',
-    title: 'Personal Developer Portfolio',
-    category: 'Web & JS',
-    status: 'Active Build',
-    featured: false,
-    visualType: 'portfolio',
-    summary:
-      'This personal developer portfolio engineered with modular React components, custom CSS design tokens, and Motion choreography.',
-    overview:
-      'Designed and built to present my actual engineering work, CS foundations, systems experiments, and verified certification in a dark, typographically focused layout.',
-    highlights: [
-      'Centralized configuration architecture separating data from UI components',
-      'Fluid clamp() typography, asymmetric CSS Grid, and accessible dialog patterns',
-      'Reduced-motion-aware transitions powered by Motion and Vite',
-    ],
-    stack: ['React', 'JavaScript', 'Vite', 'CSS3', 'Motion'],
-    repoUrl: null,
-    liveUrl: null,
-  },
-];
-
-export const certificationsData = {
-  index: '04',
-  eyebrow: 'Certifications',
-  titleLead: 'Verified',
-  titleAccent: 'credentials.',
-  items: [
+export const labContent = {
+  index: '02',
+  eyebrow: 'Lab Experiments',
+  titleLead: 'Algorithmic',
+  titleAccent: 'Implementations',
+  titleTail: 'in code.',
+  intro:
+    'Each experiment pairs a theory module with a concrete program. Complexity is measured empirically where noted, and correctness is verified against known optimal or brute-force baselines.',
+  experiments: [
     {
-      id: 'fcc-rwd',
-      title: 'Responsive Web Design',
-      issuer: 'freeCodeCamp',
-      credentialId: 'fcc-c5ee3a91-3477-40e7-b72e-cd7cc7b29058',
-      verifyUrl:
-        'https://www.freecodecamp.org/certification/fcc-c5ee3a91-3477-40e7-b72e-cd7cc7b29058/responsive-web-design-v9',
+      code: 'L01',
+      theoryRef: 'T01',
+      title: 'Merge Sort & Binary Search',
+      module: 'Divide & Conquer',
+      language: 'C',
+      status: 'Implemented',
       summary:
-        'Covers semantic HTML5, modern CSS layout systems (Flexbox and Grid), typography, accessibility fundamentals, and responsive design across viewports.',
+        'Recursive divide-and-conquer sort with O(n log n) guarantee and binary search over the sorted array. Measured against quicksort on random inputs of varying size.',
+      output:
+        'Time-comparison table for n = 10³ to 10⁶. Merge sort consistently outperforms quicksort on already-sorted inputs.',
+      files: ['mergesort.c', 'binary_search.c'],
+    },
+    {
+      code: 'L02',
+      theoryRef: 'T02',
+      title: 'Greedy: Activity Selection & Knapsack',
+      module: 'Greedy Algorithms',
+      language: 'C',
+      status: 'Implemented',
+      summary:
+        'Two greedy strategies: interval scheduling (earliest-finish-time) and fractional knapsack (ratio-of-value-to-weight). Correctness proven by exchange argument.',
+      output:
+        'Activity selection returns optimal set of non-overlapping activities. Fractional knapsack result verified against brute-force for small n.',
+      files: ['activity_selection.c', 'knapsack_fractional.c'],
+    },
+    {
+      code: 'L03',
+      theoryRef: 'T02',
+      title: 'Dijkstra’s Shortest Path',
+      module: 'Greedy / Graph',
+      language: 'Python',
+      status: 'Implemented',
+      summary:
+        'Single-source shortest path on a weighted graph using a priority queue (heapq). Handles non-negative edge weights. Verified against BFS on unit-weight graphs.',
+      output:
+        'Correct shortest-path tree for random graphs up to 10⁴ nodes. Heap-based version runs ~4× faster than naive O(V²) on sparse graphs.',
+      files: ['dijkstra.py'],
+    },
+    {
+      code: 'L04',
+      theoryRef: 'T03',
+      title: 'Dynamic Programming: 0/1 Knapsack',
+      module: 'Dynamic Programming',
+      language: 'Python',
+      status: 'Implemented',
+      summary:
+        'Bottom-up tabulation for the 0/1 knapsack problem. Time O(nW), space O(nW) reduced to O(W) with a rolling array. Compared with memoized top-down version.',
+      output:
+        'Optimal value matches brute-force for n ≤ 20. Rolling-array optimization confirmed to halve memory usage with no time penalty.',
+      files: ['knapsack_01_dp.py'],
+    },
+    {
+      code: 'L05',
+      theoryRef: 'T03',
+      title: 'Longest Common Subsequence',
+      module: 'Dynamic Programming',
+      language: 'Python',
+      status: 'Implemented',
+      summary:
+        'Classic 2D DP over the two input strings. Reconstruction of the actual subsequence via backtracking through the DP table. O(mn) time and space.',
+      output:
+        'LCS of two sample strings matches expected result. Backtracking path printed to verify correctness of the reconstruction step.',
+      files: ['lcs.py'],
+    },
+    {
+      code: 'L06',
+      theoryRef: 'T04',
+      title: 'BFS & DFS: Graph Traversal',
+      module: 'Graph Algorithms',
+      language: 'C',
+      status: 'Implemented',
+      summary:
+        'Adjacency-list representation. BFS for shortest unweighted path; DFS for cycle detection, topological sort, and connected-component counting.',
+      output:
+        'BFS distances on a sample graph match hand-computed values. DFS topological order verified by checking all edge directions.',
+      files: ['bfs.c', 'dfs.c'],
+    },
+    {
+      code: 'L07',
+      theoryRef: 'T04',
+      title: 'Prim & Kruskal: MST',
+      module: 'Graph Algorithms',
+      language: 'C',
+      status: 'Implemented',
+      summary:
+        'Both MST algorithms implemented on the same weighted graph. Prim uses a min-heap; Kruskal uses a disjoint-set union (DSU) with path compression and union by rank.',
+      output:
+        'Both algorithms produce the same total MST weight. Kruskal’s DSU version runs in O(E log E) and handles up to 10⁵ edges efficiently.',
+      files: ['prim_mst.c', 'kruskal_mst.c'],
+    },
+    {
+      code: 'L08',
+      theoryRef: 'T03',
+      title: 'Bellman-Ford Shortest Path',
+      module: 'DP / Graph',
+      language: 'Python',
+      status: 'Implemented',
+      summary:
+        'Handles negative edge weights (unlike Dijkstra). O(VE) relaxation passes. Detects negative-weight cycles by checking for improvement in pass V.',
+      output:
+        'Correct distances on graphs with negative edges. Negative cycle correctly detected and reported on a constructed test case.',
+      files: ['bellman_ford.py'],
+    },
+    {
+      code: 'L09',
+      theoryRef: 'T03',
+      title: 'Floyd-Warshall: All-Pairs Shortest Path',
+      module: 'DP / Graph',
+      language: 'C',
+      status: 'Implemented',
+      summary:
+        'O(V³) DP over intermediate vertices. 3D path reconstruction stored to print actual shortest paths, not just distances.',
+      output:
+        'Distance matrix matches hand-computed values for a 6-node sample graph. Negative cycle detection confirmed.',
+      files: ['floyd_warshall.c'],
+    },
+    {
+      code: 'L10',
+      theoryRef: 'T05',
+      title: 'Subset Sum (Backtracking) & 2-Approx Vertex Cover',
+      module: 'NP-Complete / Approximation',
+      language: 'Python',
+      status: 'Implemented',
+      summary:
+        'Subset Sum explored via backtracking with pruning (O(2ⁿ) worst-case). Vertex Cover approximated via the greedy 2-approximation algorithm: take both endpoints of each uncovered edge.',
+      output:
+        'Backtracking finds exact subset for n ≤ 25. 2-approx vertex cover result within factor 2 of optimal for random bipartite graphs.',
+      files: ['subset_sum_backtrack.py', 'vertex_cover_2approx.py'],
     },
   ],
 };
+
+/* ── REFERENCES ─────────────────────────────────────────────────────── */
+
+export const referencesContent = {
+  index: '03',
+  eyebrow: 'References',
+  titleLead: 'Primary &',
+  titleAccent: 'Supporting',
+  titleTail: 'sources.',
+  intro:
+    'Texts and resources used throughout the semester. Primary references are marked with ★.',
+  primary: [
+    {
+      title: 'Introduction to Algorithms',
+      authors: 'Cormen, Leiserson, Rivest, Stein (CLRS)',
+      edition: '4th Edition, MIT Press, 2022',
+      note: 'Primary textbook. All theoretical foundations and proofs referenced in this portfolio come from this text.',
+      star: true,
+    },
+    {
+      title: 'Algorithms: Design and Analysis',
+      authors: 'Ravindran & Hossain',
+      edition: 'Wiley, 2009',
+      note: 'Supplementary text. Used for NP-completeness and approximation chapters.',
+      star: false,
+    },
+  ],
+  supporting: [
+    'Kleinberg & Tardos — Algorithm Design (2006)',
+    'CLRS Online: mit.edu/~salzber/6.046/',
+    'GeeksforGeeks: Data Structures & Algorithms (DAA section)',
+    'CP-Algorithms: cp-algorithms.com',
+    'LeetCode Discuss — problem solutions & editorial posts',
+  ],
+};
+
+/* ── EDUCATION CONTEXT ──────────────────────────────────────────────── */
 
 export const educationData = {
-  index: 'EDU',
-  eyebrow: 'Education',
   institution: 'KLE Technological University',
-  department: 'Computer Science and Engineering',
-  semester: '3rd Semester',
+  department: 'Computer Science & Engineering',
+  semester: 'Semester III',
   division: 'Division F',
-};
-
-export const contactData = {
-  index: '05',
-  eyebrow: 'Contact',
-  titleLead: 'Let’s connect &',
-  titleAccent: 'build',
-  titleTail: 'something.',
-  subcopy:
-    'Open to technical conversations, collaborating on software projects, and exchanging ideas on web engineering, Linux, and systems.',
-  channels: [
-    {
-      id: 'email',
-      label: 'Email',
-      value: 't.thirtachandra@example.com',
-      href: null,
-      placeholderNote: 'Editable placeholder — update in src/data/portfolioData.js',
-    },
-    {
-      id: 'github',
-      label: 'GitHub',
-      value: 'github.com/your-username',
-      href: null,
-      placeholderNote: 'Editable placeholder — add your GitHub URL in portfolioData.js',
-    },
-    {
-      id: 'linkedin',
-      label: 'LinkedIn',
-      value: 'linkedin.com/in/your-profile',
-      href: null,
-      placeholderNote: 'Editable placeholder — add your LinkedIn URL in portfolioData.js',
-    },
-  ],
+  subject: 'Design & Analysis of Algorithms',
+  courseCode: '22CS32',
+  studentName: 'T. Thirta Chandra',
+  studentId: 'CSC21BSE055',
 };

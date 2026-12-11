@@ -8,7 +8,7 @@ export function Footer() {
         <div className="footer__left">
           <span className="footer__brand">{siteProfile.monogram}</span>
           <span className="footer__meta">
-            © {siteProfile.year} {siteProfile.fullName} · Built with React, Vite &amp; Motion
+            © {siteProfile.year} {siteProfile.fullName} · DAA Self-Learning Portfolio · KLE Technological University
           </span>
         </div>
 

@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { heroContent, siteProfile } from '../../data/portfolioData';
+import { heroContent, siteProfile, educationData } from '../../data/portfolioData';
 import { MagneticButton } from '../ui/MagneticButton';
 import './HeroSection.css';
 
@@ -7,11 +7,12 @@ const EXPO_EASE = [0.16, 1, 0.3, 1];
 
 export function HeroSection() {
   return (
-    <section id="top" className="hero" aria-label="Introduction">
+    <section id="top" className="hero" aria-label="DAA Portfolio Introduction">
       <div className="hero__glow" aria-hidden="true" />
       <div className="hero__grid-line" aria-hidden="true" />
 
       <div className="container hero__container">
+        {/* Meta bar */}
         <motion.div
           className="hero__meta-bar"
           initial={{ opacity: 0, y: -8 }}
@@ -23,10 +24,10 @@ export function HeroSection() {
             <span className="hero__name">{siteProfile.fullName}</span>
             <span className="hero__role-tag">{siteProfile.title}</span>
           </div>
-
           <p className="mono-label hero__subrole">{siteProfile.subtitle}</p>
         </motion.div>
 
+        {/* Cinematic headline */}
         <h1 className="hero__headline">
           {heroContent.headlineLines.map((line, index) => (
             <span key={index} className="hero__line-mask">
@@ -35,8 +36,8 @@ export function HeroSection() {
                 initial={{ y: '110%' }}
                 animate={{ y: '0%' }}
                 transition={{
-                  delay: 0.1 + index * 0.09,
-                  duration: 0.78,
+                  delay: 0.15 + index * 0.1,
+                  duration: 0.85,
                   ease: EXPO_EASE,
                 }}
               >
@@ -56,12 +57,32 @@ export function HeroSection() {
           ))}
         </h1>
 
+        {/* Academic context strip */}
+        <motion.div
+          className="hero__academic-strip"
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.32, duration: 0.6, ease: EXPO_EASE }}
+        >
+          {[
+            educationData.institution,
+            educationData.department,
+            educationData.semester,
+            educationData.subject,
+          ].map((item) => (
+            <span key={item} className="hero__academic-item">
+              {item}
+            </span>
+          ))}
+        </motion.div>
+
+        {/* Bottom split: intro + navigation cards */}
         <div className="hero__bottom">
           <motion.div
             className="hero__manifesto-col"
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.38, duration: 0.65, ease: EXPO_EASE }}
+            transition={{ delay: 0.4, duration: 0.65, ease: EXPO_EASE }}
           >
             <p className="hero__manifesto">{heroContent.intro}</p>
 
@@ -79,31 +100,57 @@ export function HeroSection() {
             </div>
           </motion.div>
 
-          <motion.aside
-            className="hero__focus-card"
-            aria-label={heroContent.focusPanel.title}
+          {/* Two prominent nav cards: THEORY & LAB */}
+          <motion.div
+            className="hero__nav-cards"
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.48, duration: 0.65, ease: EXPO_EASE }}
           >
-            <div className="hero__focus-header">
-              <span className="mono-label hero__focus-index">
-                {heroContent.focusPanel.index}
-              </span>
-              <span className="hero__focus-badge">{heroContent.focusPanel.title}</span>
-            </div>
-
-            <p className="hero__focus-desc">{heroContent.focusPanel.summary}</p>
-
-            <dl className="hero__focus-metrics">
-              {heroContent.focusPanel.highlights.map((item) => (
-                <div key={item.label}>
-                  <dt className="hero__metric-label">{item.label}</dt>
-                  <dd className="hero__metric-value">{item.value}</dd>
+            <a href="#theory" className="hero__nav-card">
+              <div className="hero__nav-card-header">
+                <span className="mono-label hero__nav-card-index">01</span>
+                <span className="hero__nav-card-badge">Theoretical</span>
+              </div>
+              <h3 className="hero__nav-card-title">Theory</h3>
+              <p className="hero__nav-card-desc">
+                Five algorithmic design paradigms, their representative algorithms, and
+                asymptotic complexity reasoning.
+              </p>
+              <div className="hero__nav-card-metrics">
+                <div className="hero__metric">
+                  <dt className="hero__metric-label">Modules</dt>
+                  <dd className="hero__metric-value">5</dd>
                 </div>
-              ))}
-            </dl>
-          </motion.aside>
+                <div className="hero__metric">
+                  <dt className="hero__metric-label">Algorithms</dt>
+                  <dd className="hero__metric-value">30+</dd>
+                </div>
+              </div>
+            </a>
+
+            <a href="#lab" className="hero__nav-card hero__nav-card--lab">
+              <div className="hero__nav-card-header">
+                <span className="mono-label hero__nav-card-index">02</span>
+                <span className="hero__nav-card-badge hero__nav-card-badge--lab">Lab</span>
+              </div>
+              <h3 className="hero__nav-card-title">Lab Experiments</h3>
+              <p className="hero__nav-card-desc">
+                Ten hands-on implementations in C and Python, with complexity measurements
+                and correctness verification.
+              </p>
+              <div className="hero__nav-card-metrics">
+                <div className="hero__metric">
+                  <dt className="hero__metric-label">Experiments</dt>
+                  <dd className="hero__metric-value">10</dd>
+                </div>
+                <div className="hero__metric">
+                  <dt className="hero__metric-label">Languages</dt>
+                  <dd className="hero__metric-value">C · Python</dd>
+                </div>
+              </div>
+            </a>
+          </motion.div>
         </div>
       </div>
     </section>
